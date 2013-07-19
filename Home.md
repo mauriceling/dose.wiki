@@ -5,3 +5,6 @@ Biology can be thought as 2 different things - making use of what is available (
 I consider simulation to be an important tool to study about life. It allows us to merge mathematical modelling to life. How cells move? How wounds heal? How are genetic/protein gradients used? Protein gradients is a crucial concept in development biology. Different homeobox genes are activated by complex set of gradients. Cell cycle control proteins, like cyclins, are determined by protein gradients. Can we simulate these gradients from the protein level to the organism level? This will give us a simulatable cell/organism which can then enable us to examine hypotheses before even doing any wet-lab experiments.
 
 Can we consolidate our current knowledge to re-construct a virtual representation of life? Maybe then, we can really construct life.
+
+### Other pages:
+* [Annotated Publications](https://github.com/mauriceling/dose/wiki/Annotated-Publications)
