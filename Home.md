@@ -22,6 +22,6 @@ Hence, I decided to design an artificial life / digital organism simulator that 
 
 > This manuscript describes the implementation and test of Ragaraja instruction set version 1.0, which is the core genomic interpreter of DOSE.
 
-From this foundation, Digital Organisms Simulation Environment (DOSE) can be build.
+From this foundation, the complete suite of Digital Organisms Simulation Environment (DOSE) can be build.
 
 ### Other pages:
