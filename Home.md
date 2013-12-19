@@ -25,4 +25,4 @@ Hence, I decided to design an artificial life / digital organism simulator that 
 From this foundation, the complete suite of Digital Organisms Simulation Environment (DOSE) can be build.
 
 ### Other pages:
-[[Module documentation for DOSE version 1.0.0](http://maurice.vodien.com/project-dose/v1.0.0/index.html)]
+* [Module documentation for DOSE version 1.0.0](http://maurice.vodien.com/project-dose/v1.0.0/index.html)
