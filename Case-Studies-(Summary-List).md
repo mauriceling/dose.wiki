@@ -1,1 +1,1 @@
-Under construction
+A case study comprises of one or more examples.
