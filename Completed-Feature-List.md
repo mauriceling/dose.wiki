@@ -1,1 +1,1 @@
-Under construction
+* Organization of biological entities from chromosome, genome (consisting of one or more chromosomes), organism (consisting of one genome), population (consisting of one or more organisms). Reference: Foundational paper; Lim et al., 2010.
