@@ -27,17 +27,19 @@
 27. Simulation parameters - clean_cell to define whether a new cytoplasm is needed for each expression. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 28. Simulation parameters - interpret_chromosome to define whether the genome is expressed (interpreted by Rajaraga). **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 29. Simulation parameters - max_codon to define the maximum number of codons to express. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
-30. Simulation parameters - population_size
-31. Simulation parameters - eco_cell_capacity
+30. Simulation parameters - population_size to define the initial number of organisms for each population. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+31. Simulation parameters - eco_cell_capacity to define the initial capacity of each ecological cell. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 32. Simulation parameters - world_x, world_y, world_z to define the size of world in x, y, and z coordinates. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
-33. Simulation parameters - maximum_generations
-34. Simulation parameters - fossilized_ratio
-35. Simulation parameters - fossilized_frequency
-36. Simulation parameters - print_frequency
-37. Simulation parameters - ragaraja_version
-38. Simulation parameters - ragaraja_instructions
-39. Simulation parameters - eco_buried_frequency
-40. Simulation parameters - database_file to define the file name of logging database. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
-41. Simulation parameters - database_logging_frequency to define the interval of database logging. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+33. Simulation parameters - maximum_generations to define the maximum number of generations to simulate. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+34. Simulation parameters - fossilized_ratio to define the proportion of populations for each fossilization. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+35. Simulation parameters - fossilized_frequency to define the interval of fossilization. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+36. Simulation parameters - ragaraja_version to define the version of Ragaraja instructions to use. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+37. Simulation parameters - ragaraja_instructions to define a specific list of Ragaraja instructions to use. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+38. Simulation parameters - eco_buried_frequency to define the interval of ecological burial. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+30. Simulation parameters - database_file to define the file name of logging database. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+40. Simulation parameters - database_logging_frequency to define the interval of database logging. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+41. Simulation functions - mutation_scheme to specify the mutation scheme for each organism. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+42. Simulation functions - population_report to generate simulation text report. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+43. Simulation functions - database_report to log organisms and ecological system into the logging database at specified intervals. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 
 xx. Sequential simulation - organism by organism mutation and mating within a cell, cell by cell processing until all ecological cells are processed. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
