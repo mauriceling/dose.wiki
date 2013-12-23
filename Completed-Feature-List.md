@@ -49,5 +49,9 @@
 49. Simulation functions - mating function to define mating behavior of organisms in each generation. **Reference: [Example 03](https://github.com/mauriceling/dose/blob/master/examples/03_no_migration_isolated_mating.py).**  
 50. Simulation functions - organism_movement to trigger organism movement from current ecological cell to an adjacent ecological cell. **Reference: [Example 04](https://github.com/mauriceling/dose/blob/master/examples/04_adjacent_migration_isolated_mating.py).** 
 51. Simulation functions - organism_location to trigger organism movement from current ecological cell to a distant ecological cell. **Reference: [Example 05](https://github.com/mauriceling/dose/blob/master/examples/05_long_migration_isolated_mating.py).** 
+52. Simulation revival parameters - sim_folder to define location of simulation files to be revived. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).** 
+53. Simulation revival parameters - eco_file to specify which \*.eco file to be excavated for re-simulation. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).**
+54. Simulation revival parameters - pop_files to specify which \*.gap files to be revived for re-simulation. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).**
+55. Simulation revival parameters - extend_gen to define the length of the re-simulation in generations. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).** 
 
 -- NOTE: un-used simulation parameters are additional_mutation and goal --
