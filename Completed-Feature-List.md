@@ -44,5 +44,9 @@
 44. Logging all population details into database. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 45. Logging entire ecological details into database. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 46. Sequential simulation - organism by organism mutation and mating within a cell, cell by cell processing until all ecological cells are processed. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+47. Deployment scheme - deployment code 1 to deploy all organisms into one eco cell specified in simulation parameter population_locations. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+48. Deployment scheme - deployment code 2 to deploy all organisms randomly into the different eco cells specified in simulation parameter population_locations with dependence to simulation parameter eco_cell_capacity. **Reference: version 1.0.0.**
+49. Deployment scheme - deployment code 3 to deploy all organisms evenly into the different eco cells specified in simulation parameter population_locations. **Reference: [Example 02](https://github.com/mauriceling/dose/blob/master/examples/02_basic_functions_even_deployment.py).**
+50. Deployment scheme - deployment code 4 to deploy all organisms centrally into one specified cell via simulation parameter population_locations and to spread organism deployment around its adjacent cells when simulation parameter eco_cell_capacity is reached. **Reference: version 1.0.0.**
 
 -- NOTE: un-used simulation parameters are additional_mutation and goal --
