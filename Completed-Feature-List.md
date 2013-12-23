@@ -41,5 +41,8 @@
 41. Simulation functions - mutation_scheme to specify the mutation scheme for each organism. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 42. Simulation functions - population_report to generate simulation text report. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 43. Simulation functions - database_report to log organisms and ecological system into the logging database at specified intervals. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+44. Logging all population details into database. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+45. Logging entire ecological details into database. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+46. Sequential simulation - organism by organism mutation and mating within a cell, cell by cell processing until all ecological cells are processed. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
 
-xx. Sequential simulation - organism by organism mutation and mating within a cell, cell by cell processing until all ecological cells are processed. **Reference: [Example 01](https://github.com/mauriceling/dose/blob/master/examples/01_basic_functions_one_cell_deployment.py).**
+-- NOTE: un-used simulation parameters are additional_mutation and goal --
