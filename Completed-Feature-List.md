@@ -53,5 +53,3 @@
 53. Simulation revival parameters - eco_file to specify which \*.eco file to be excavated for re-simulation. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).**
 54. Simulation revival parameters - pop_files to specify which \*.gap files to be revived for re-simulation, wherein each \*.gap file specified would be considered as one population. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).**
 55. Simulation revival parameters - extend_gen to define the number of generations in continued simulation. **Reference: [Example 06] (https://github.com/mauriceling/dose/blob/master/examples/06_revive_simulation_01.py).** 
-
--- NOTE: un-used simulation parameters are additional_mutation and goal --
