@@ -10,3 +10,5 @@
 * Simulation functions - generation_events
 * Simulation functions - deployment_scheme to define a method of deploying/distributing initial population(s) into the world.
 * Organism status - alive, vitality, parents, age, gender, lifespan, fitness, blood, and death
+* Deployment scheme - deployment code 2
+* Deployment scheme - deployment code 4
