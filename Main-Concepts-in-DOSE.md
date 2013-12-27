@@ -1,0 +1,1 @@
+There are a couple of concepts in DOSE that are necessary to grasp before writing a simulation.
