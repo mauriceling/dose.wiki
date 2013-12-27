@@ -16,4 +16,6 @@ A case study comprises of one or more examples.
 
 * **[Example 08](https://github.com/mauriceling/dose/blob/master/examples/08_revive_simulation_03.py) (file: 08_revive_simulation_03.py):**
 
-* **Case study 01 using Example 09 (files: [09_adjacent_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/09_adjacent_migration_isolated_mating.py),):**
+* **Case study 01 using Example 09 (files: [09_adjacent_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/09_adjacent_migration_isolated_mating.py), [09_long_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/09_long_migration_isolated_mating.py), and [09_no_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/09_no_migration_isolated_mating.py)):**
+
+* **Case study 02 using Example 10 (files: [10_adjacent_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/10_adjacent_migration_isolated_mating.py), [10_long_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/10_long_migration_isolated_mating.py), and [10_no_migration_isolated_mating.py](https://github.com/mauriceling/dose/blob/master/examples/10_no_migration_isolated_mating.py)):**
