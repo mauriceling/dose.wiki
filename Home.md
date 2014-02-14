@@ -22,5 +22,9 @@ However, if I can simulate a bacteria or any life form in a computer, then I can
 ## License
 Unless otherwise specified, dose.copads package will be licensed under Python Software Foundation License version 2; all other files will be licensed [GNU General Public License version 3](https://github.com/mauriceling/dose/blob/master/LICENSE).
 
+## Authors
+* [[Maurice HT Ling]]
+* [[Clarence FG Castillo]]
+
 ## Documentation for Releases
 * [version 1.0.0](http://maurice.vodien.com/project-dose/v1.0.0/index.html)
