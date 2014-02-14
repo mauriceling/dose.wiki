@@ -27,4 +27,5 @@ Unless otherwise specified, [dose.copads](https://github.com/copads/copads) pack
 * [[Clarence FG Castillo]]
 
 ## Documentation for Releases
+* [version 1.0.2](http://maurice.vodien.com/project-dose/v1.0.2/index.html)
 * [version 1.0.0](http://maurice.vodien.com/project-dose/v1.0.0/index.html)
