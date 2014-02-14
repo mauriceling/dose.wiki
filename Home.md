@@ -20,7 +20,7 @@ However, if I can simulate a bacteria or any life form in a computer, then I can
 * [[Published Experiments]]
 
 ## License
-Unless otherwise specified, dose.copads package will be licensed under Python Software Foundation License version 2; all other files will be licensed [GNU General Public License version 3](https://github.com/mauriceling/dose/blob/master/LICENSE).
+Unless otherwise specified, [dose.copads](https://github.com/copads/copads) package will be licensed under Python Software Foundation License version 2; all other files will be licensed [GNU General Public License version 3](https://github.com/mauriceling/dose/blob/master/LICENSE).
 
 ## Authors
 * [[Maurice HT Ling]]
