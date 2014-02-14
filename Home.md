@@ -7,8 +7,20 @@ However, if I can simulate a bacteria or any life form in a computer, then I can
 **Digital Organisms Simulation Environment (DOSE)** is essentially a virtual world simulator for studying digital organisms. I will argue that digital organisms are considered living organisms ([Koh and Ling, 2013](http://www.iconceptpress.com/download/paper/13032417302650.pdf)). Despite so, being a molecular biologist by training, I have a hard time mapping components of digital organisms into biological life whenever such components are too abstract. Hence, I decided to design an artificial life / digital organism simulator that bears resemblance to biological life and ecology. 
 
 ## Contents
-* [[Main Concepts in DOSE]]
+* [[Obtaining and Installing DOSE]]
 * [[Completed Feature List]]
+* [[Development Roadmap]]
+* Using DOSE
+    * [[Main Concepts in DOSE]]
+    * [[How to write a simulation?]]
+    * [[Examples and Case Studies]]
+* DOSE Platform and Technologies
+    * [[Foundational Papers on DOSE]]
+    * [[DOSE Technology Papers]]
+* [[Published Experiments]]
 
-## Documentation for Releases:
+## License
+Unless otherwise specified, dose.copads package will be licensed under Python Software Foundation License version 2; all other files will be licensed [GNU General Public License version 3](https://github.com/mauriceling/dose/blob/master/LICENSE).
+
+## Documentation for Releases
 * [version 1.0.0](http://maurice.vodien.com/project-dose/v1.0.0/index.html)
