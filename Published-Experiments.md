@@ -1,1 +1,3 @@
-Under construction
+[1] Castillo, CFG, Ling, MHT. 2014. Digital Organism Simulation Environment (DOSE): A Library for Ecologically-Based In Silico Experimental Evolution. Advances in Computer Science: an International Journal 3(1): 44-50. [[Abstract](http://www.acsij.org/publications/acsij-2014-volume-3-issue-1/digital-organism-simulation-environment-%28dose%29-a-library-for-ecologically-based-in-silico-experimental-evolution)] [[PDF](http://www.acsij.org/documents/v3i1/ACSIJ-2013-3-1-291.pdf)]
+
+> Two experiments (see [[Examples and Case Studies]])
