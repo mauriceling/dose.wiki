@@ -12,8 +12,8 @@ However, if I can simulate a bacteria or any life form in a computer, then I can
 * [[Development Roadmap]]
 * Using DOSE
     * [[Main Concepts in DOSE]]
-    * [[What happens in a simulation?]]
-    * [[How to write a simulation?]]
+    * [[What Happens in a Simulation?]]
+    * [[How to Write a Simulation?]]
     * [[Examples and Case Studies]]
 * DOSE Platform and Technologies
     * [[Foundational Papers on DOSE]]
