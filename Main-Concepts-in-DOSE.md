@@ -8,6 +8,8 @@ As the genome size is a memory allocation, it is rarely that digital organisms (
 
 * **Organism, and Population**
 
+An organism (DO) is an encapsulation of its genome and the status of the organism (see [[Genome and Status of an Organism]] for details). One or more organisms will make up a population. Population(s) is one of the two simulation entries of DOSE. Hence, at the simplest, a population can be just one organism with one chromosome as its genome.
+
 * **Ecosystem and World**
 
 * **Mutations**
