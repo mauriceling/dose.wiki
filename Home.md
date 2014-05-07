@@ -13,6 +13,7 @@ However, if I can simulate a bacteria or any life form in a computer, then I can
 * Using DOSE
     * [[Main Concepts in DOSE]]
     * [[Genome and Status of an Organism]]
+    * [[DOSE World]]
     * [[What Happens in a Simulation?]]
     * [[How to Write a Simulation?]]
     * [[Examples and Case Studies]]
