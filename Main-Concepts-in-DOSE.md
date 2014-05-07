@@ -12,6 +12,8 @@ An organism (DO) is an encapsulation of its genome and the status of the organis
 
 * **Ecosystem and World**
 
+A world is an encapsulation of an ecosystem and a set of operations on the ecosystem (see [[DOSE World]] for details). An ecosystem is made up of one or more ecological cells, which is a quantum of space. All organisms within the same ecological cell are deemed to be within the same space. Movement of organisms is defined as a change in ecological cell. However, the organisms do not reside within the ecosystem, instead each organism is mapped onto one ecological cell. This means that each organism has to be aware of their own location by means of their organism status. The state of each ecological cell is defined as 4 lists.
+
 * **Mutations**
 
 * **Gene Expression**
