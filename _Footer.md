@@ -1,1 +1,1 @@
-Copyright (c) 2010-2014, [[Maurice HT Ling]] on behalf of all authors.
+Copyright (c) 2010-2015, [[Maurice HT Ling]] on behalf of all authors.
