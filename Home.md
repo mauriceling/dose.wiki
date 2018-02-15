@@ -30,6 +30,4 @@ Unless otherwise specified, [dose.copads](https://github.com/copads/copads) pack
 * [[Maurice HT Ling]]
 * [[Clarence FG Castillo]]
 
-## Documentation for Releases
-* [version 1.0.2](http://maurice.vodien.com/project-dose/v1.0.2/index.html)
-* [version 1.0.0](http://maurice.vodien.com/project-dose/v1.0.0/index.html)
+*Module documentation for for latest releases is found in code repository - [module_documentation](https://github.com/mauriceling/dose/tree/master/module-documentation) folder.*
