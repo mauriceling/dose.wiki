@@ -30,4 +30,4 @@ Unless otherwise specified, [dose.copads](https://github.com/copads/copads) pack
 * [[Maurice HT Ling]]
 * [[Clarence FG Castillo]]
 
-*Module documentation for for latest releases is found in code repository - [module_documentation](https://github.com/mauriceling/dose/tree/master/module-documentation) folder.*
+*Module documentation for for latest releases is found in code repository - [module_documentation](https://github.com/mauriceling/dose/tree/master/module-documentation) folder. Please download or fork DOSE repository to access the documentation as it will be in your downloaded or pulled (from forking DOSE repository) folder.*
