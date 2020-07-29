@@ -17,7 +17,7 @@ However, if I can simulate a bacteria or any life form in a computer, then I can
     * [[What Happens in a Simulation?]]
     * [[How to Write a Simulation?]]
     * [[Examples and Case Studies]]
-* [Videos on DOSE](https://github.com/mauriceling/mauriceling.github.io/wiki/Videos-on-YouTube/_edit#video-series-digital-organism-simulation-environment-dose)
+* [Videos on DOSE](https://github.com/mauriceling/mauriceling.github.io/wiki/Videos-on-YouTube#video-series-digital-organism-simulation-environment-dose)
 * DOSE Platform and Technologies
     * [[Foundational Papers on DOSE]]
     * [[DOSE Technology Papers]]
