@@ -10,4 +10,4 @@
 
 [[Completed Feature List]]
 
-[[Published Experiments]]
+[[Studies using DOSE]]
